@@ -1,3 +1,9 @@
+### THE SILVER ISLES
+
+The Silver Isles are floating islands above the clouds.
+
+They remain in the sky because of ancient magical crystals called Sky Hearts.
+
 The Aerathi civilization lives here.
 
 They are scholars, explorers, and inventors.
@@ -13,7 +19,7 @@ The Aerathi believe other worlds exist beyond Aetherion.
 
 Some believe they are not the first civilization to discover this truth.
 
-THE BLACKWATER DEPTHS
+### THE BLACKWATER DEPTHS
 
 The Blackwater Depths are a dangerous ocean region where few ships return.
 
@@ -27,17 +33,3 @@ Sailors tell stories of:
 The underwater civilization of Nerathis claims ownership of the oceans.
 
 The Nerathi know secrets about the ancient world that surface civilizations have forgotten.
-
-3. THE MAGIC SYSTEM: THE WEAVE OF AETHER
-
-Magic in Aetherion is called Aether Weaving.
-
-Everything contains Aether, the energy left behind from creation.
-
-Those who manipulate it are called Weavers.
-
-There are six major schools of magic.
-
-FLAME WEAVING
-
-Connected to Veyr, the force of change.

@@ -1,8 +1,4 @@
-THE STARS BEYOND AETHERION
-
-Explorers discover that their world may only be one part of a much larger universe.
-
-CONCLUSION
+## CONCLUSION
 
 Aetherion is a world where magic is not merely a tool.
 

@@ -84,6 +84,8 @@ async function ChatOnce(userInput) {
       content: `Use the following information to answer.\n\nCONTEXT:\n${context}\n\nQUESTION: ${userInput}`
     };
 
+    console.log(messages.map(m => `${m.role}: ${m.content}`).join("\n"));
+
     // 4. Stream the response
     stopSpinner = spin("Waiting for model...");
     const stream = await ollama.chat({

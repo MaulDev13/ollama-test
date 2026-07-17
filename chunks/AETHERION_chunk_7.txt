@@ -1,3 +1,19 @@
+The Nerathi know secrets about the ancient world that surface civilizations have forgotten.
+
+## 3. THE MAGIC SYSTEM: THE WEAVE OF AETHER
+
+Magic in Aetherion is called Aether Weaving.
+
+Everything contains Aether, the energy left behind from creation.
+
+Those who manipulate it are called Weavers.
+
+There are six major schools of magic.
+
+### FLAME WEAVING
+
+Connected to Veyr, the force of change.
+
 Flame Weavers control:
 
 - Fire
@@ -9,7 +25,7 @@ Powerful Flame Weavers can create storms of magical fire.
 
 However, excessive use can make them obsessed with change and power.
 
-LIFE WEAVING
+### LIFE WEAVING
 
 Connected to Aera.
 
@@ -22,7 +38,7 @@ Life Weavers can:
 
 The strongest Life Weavers are called Garden Saints.
 
-SHADOW WEAVING
+### SHADOW WEAVING
 
 Connected to Nhal.
 
@@ -36,33 +52,3 @@ Shadow Weavers control:
 Some use this magic to communicate with spirits.
 
 Others use it for forbidden purposes.
-
-STORM WEAVING
-
-The magic of sky and sea.
-
-Storm Weavers control:
-
-- Wind
-- Lightning
-- Weather
-- Ocean currents
-
-SOUL WEAVING
-
-The rarest magic.
-
-Soul Weavers can:
-
-- Enter dreams
-- Bind magical creatures
-- Transfer memories
-- Create artificial life
-
-Many kingdoms consider this magic dangerous.
-
-TIME WEAVING
-
-The forbidden art.
-
-Time Weavers can influence moments of reality.

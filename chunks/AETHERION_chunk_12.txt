@@ -1,16 +1,6 @@
-LYRA AERENTH
+Some call him a villain. Others believe he is the only person who understands the coming disaster.
 
-An Aerathi explorer who discovers evidence of worlds beyond Aetherion.
-
-THORNE BLACKVEIL
-
-A mysterious Shadow Weaver.
-
-Some call him a villain.
-
-Others believe he is the only person who understands the coming disaster.
-
-9. THEMES OF AETHERION
+## 9. THEMES OF AETHERION
 
 The world explores questions such as:
 
@@ -20,20 +10,24 @@ The world explores questions such as:
 - Does destiny control people?
 - Can destruction create something new?
 
-10. FUTURE STORIES
+## 10. FUTURE STORIES
 
-THE LOST CITY OF KAR DOVAR
+### THE LOST CITY OF KAR DOVAR
 
 Explorers discover an underground kingdom containing a weapon that could change history.
 
-THE BLACKWATER EXPEDITION
+### THE BLACKWATER EXPEDITION
 
 Heroes travel into the forbidden ocean to uncover the truth of the First Age.
 
-THE LAST DRAGON WAR
+### THE LAST DRAGON WAR
 
 Ancient dragons return and force civilizations to choose sides.
 
-THE BROKEN CROWN
+### THE BROKEN CROWN
 
 A kingdom collapses when its ruler discovers a dangerous magical secret.
+
+### THE STARS BEYOND AETHERION
+
+Explorers discover that their world may only be one part of a much larger universe.
